@@ -1,0 +1,17 @@
+C:\ROGELIO\hola\bin\Debug\net7.0-windows\hola.exe
+C:\ROGELIO\hola\bin\Debug\net7.0-windows\hola.deps.json
+C:\ROGELIO\hola\bin\Debug\net7.0-windows\hola.runtimeconfig.json
+C:\ROGELIO\hola\bin\Debug\net7.0-windows\hola.dll
+C:\ROGELIO\hola\bin\Debug\net7.0-windows\hola.pdb
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.csproj.AssemblyReference.cache
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.Form1.resources
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.csproj.GenerateResource.cache
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.GeneratedMSBuildEditorConfig.editorconfig
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.AssemblyInfoInputs.cache
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.AssemblyInfo.cs
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.csproj.CoreCompileInputs.cache
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.dll
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\refint\hola.dll
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.pdb
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\hola.genruntimeconfig.cache
+C:\ROGELIO\hola\obj\Debug\net7.0-windows\ref\hola.dll
